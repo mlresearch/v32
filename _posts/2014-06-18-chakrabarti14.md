@@ -22,6 +22,7 @@ lastpage: 882
 page: 874-882
 order: 874
 cycles: false
+bibtex_author: Chakrabarti, Deepayan and Funiak, Stanislav and Chang, Jonathan and Macskassy, Sofus
 author:
 - given: Deepayan
   family: Chakrabarti

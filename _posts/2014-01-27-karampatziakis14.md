@@ -22,6 +22,7 @@ lastpage: 502
 page: 494-502
 order: 494
 cycles: false
+bibtex_author: Karampatziakis, Nikos and Mineiro, Paul
 author:
 - given: Nikos
   family: Karampatziakis

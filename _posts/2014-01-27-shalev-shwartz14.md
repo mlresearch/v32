@@ -20,6 +20,7 @@ lastpage: 72
 page: 64-72
 order: 64
 cycles: false
+bibtex_author: Shalev-Shwartz, Shai and Zhang, Tong
 author:
 - given: Shai
   family: Shalev-Shwartz

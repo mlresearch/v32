@@ -21,6 +21,7 @@ lastpage: 189
 page: 181-189
 order: 181
 cycles: false
+bibtex_author: Korattikara, Anoop and Chen, Yutian and Welling, Max
 author:
 - given: Anoop
   family: Korattikara

@@ -28,6 +28,7 @@ lastpage: 612
 page: 604-612
 order: 604
 cycles: false
+bibtex_author: Sohl-Dickstein, Jascha and Poole, Ben and Ganguli, Surya
 author:
 - given: Jascha
   family: Sohl-Dickstein

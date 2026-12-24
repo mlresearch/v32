@@ -24,6 +24,7 @@ lastpage: 1520
 page: 1512-1520
 order: 1512
 cycles: false
+bibtex_author: Hernandez-Lobato, Jose Miguel and Houlsby, Neil and Ghahramani, Zoubin
 author:
 - given: Jose Miguel
   family: Hernandez-Lobato

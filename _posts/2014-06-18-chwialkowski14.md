@@ -21,6 +21,7 @@ lastpage: 1430
 page: 1422-1430
 order: 1422
 cycles: false
+bibtex_author: Chwialkowski, Kacper and Gretton, Arthur
 author:
 - given: Kacper
   family: Chwialkowski

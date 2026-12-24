@@ -23,6 +23,7 @@ lastpage: 36
 page: 28-36
 order: 28
 cycles: false
+bibtex_author: Kontorovich, Aryeh
 author:
 - given: Aryeh
   family: Kontorovich

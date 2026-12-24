@@ -21,6 +21,7 @@ lastpage: 927
 page: 919-927
 order: 919
 cycles: false
+bibtex_author: Krishnamurthy, Akshay and Kandasamy, Kirthevasan and Poczos, Barnabas and Wasserman, Larry
 author:
 - given: Akshay
   family: Krishnamurthy

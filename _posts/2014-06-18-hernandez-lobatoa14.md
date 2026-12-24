@@ -23,6 +23,7 @@ lastpage: 387
 page: 379-387
 order: 379
 cycles: false
+bibtex_author: Hernandez-Lobato, Jose Miguel and Houlsby, Neil and Ghahramani, Zoubin
 author:
 - given: Jose Miguel
   family: Hernandez-Lobato

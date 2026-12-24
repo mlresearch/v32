@@ -24,6 +24,7 @@ lastpage: 1898
 page: 1890-1898
 order: 1890
 cycles: false
+bibtex_author: Papailiopoulos, Dimitris and Mitliagkas, Ioannis and Dimakis, Alexandros and Caramanis, Constantine
 author:
 - given: Dimitris
   family: Papailiopoulos

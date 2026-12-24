@@ -20,6 +20,7 @@ lastpage: 377
 page: 369-377
 order: 369
 cycles: false
+bibtex_author: Abbasi-Yadkori, Yasin and Bartlett, Peter and Kanade, Varun
 author:
 - given: Yasin
   family: Abbasi-Yadkori

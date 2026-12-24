@@ -21,6 +21,7 @@ lastpage: 726
 page: 719-726
 order: 719
 cycles: false
+bibtex_author: Sohl-Dickstein, Jascha and Mudigonda, Mayur and DeWeese, Michael
 author:
 - given: Jascha
   family: Sohl-Dickstein

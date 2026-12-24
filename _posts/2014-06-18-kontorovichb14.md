@@ -23,6 +23,7 @@ lastpage: 900
 page: 892-900
 order: 892
 cycles: false
+bibtex_author: Kontorovich, Aryeh and Weiss, Roi
 author:
 - given: Aryeh
   family: Kontorovich

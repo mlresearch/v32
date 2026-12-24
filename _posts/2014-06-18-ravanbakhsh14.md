@@ -25,6 +25,7 @@ lastpage: 1043
 page: 1035-1043
 order: 1035
 cycles: false
+bibtex_author: Ravanbakhsh, Siamak and Srinivasa, Christopher and Frey, Brendan and Greiner, Russell
 author:
 - given: Siamak
   family: Ravanbakhsh

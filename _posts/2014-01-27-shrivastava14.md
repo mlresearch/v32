@@ -32,6 +32,7 @@ lastpage: 565
 page: 557-565
 order: 557
 cycles: false
+bibtex_author: Shrivastava, Anshumali and Li, Ping
 author:
 - given: Anshumali
   family: Shrivastava
